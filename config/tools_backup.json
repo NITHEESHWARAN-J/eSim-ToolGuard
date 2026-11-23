@@ -1,0 +1,19 @@
+
+{
+    "tools": [
+        {
+            "name": "Python",
+            "command": "python",
+            "version_args": ["--version"],
+            "package_manager": "winget",
+            "package_id": ""
+        },
+        {
+            "name": "Git",
+            "command": "git",
+            "version_args": ["--version"],
+            "package_manager": "winget",
+            "package_id": ""
+        }
+    ]
+}

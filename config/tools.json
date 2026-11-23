@@ -1,0 +1,26 @@
+
+{
+    "tools": [
+        {
+            "name": "jq",
+            "command": "jq",
+            "version_args": ["--version"],
+            "package_manager": "winget",
+            "package_id": "jqlang.jq"
+        },
+        {
+            "name": "Python",
+            "command": "python",
+            "version_args": ["--version"],
+            "package_manager": "winget",
+            "package_id": ""
+        },
+        {
+            "name": "Git",
+            "command": "git",
+            "version_args": ["--version"],
+            "package_manager": "winget",
+            "package_id": "Git.Git"
+        }
+    ]
+}
